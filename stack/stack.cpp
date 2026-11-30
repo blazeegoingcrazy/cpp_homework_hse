@@ -1,88 +1,52 @@
 #include "stack.h"
-#include <utility>
 
-stack::stack(const stack& other)
+void Push(stack& stack, const char* str)
 {
-	if (other.head_ == nullptr) {
+	if (str == nullptr) {
 		return;
 	}
 
-	Node* current = other.head_;
+	size_t len = std::strlen(str);
+	char* copy = new char[len + 1];
+	std::strcpy(copy, str);
 
-	Node* temp_Node = new Node{};
-	temp_Node->value_ = current->value_;
-	
-	head_ = temp_Node;
+	Node* newNode = new Node{copy, stack.head_};
 
-	Node* tail = head_;
-	current = current->next;
-
-	while (current != nullptr) {
-		Node* newNode = new Node{};
-		newNode->value_ = current->value_;
-
-		tail->next = newNode;
-		tail = newNode;
-		current = current->next;
-	}
-
-	size_ = other.size_;
+	stack.head_ = newNode;
+	++stack.size_;
 }
 
-stack::~stack()
+void Pop(stack& stack)
 {
-	Clear();
-}
-
-stack& stack::operator=(const stack& other)
-{
-	stack temp(other);
-
-	std::swap(head_, temp.head_);
-	std::swap(size_, temp.size_);
-	return *this;
-}
-
-void stack::Push(const std::string& str)
-{
-	Node* newNode = new Node{};
-
-	newNode->next = head_;
-	newNode->value_ = str;
-	head_ = newNode;
-
-	++size_;
-}
-
-void stack::Pop()
-{
-	if (size_ == 0) {
+	if (stack.head_ == nullptr) {
 		return;
 	}
 
-	Node* temp_ptr = head_->next;
-	delete head_;
-	head_ = temp_ptr;
+	Node* temp = stack.head_;
+	stack.head_ = stack.head_->next;
 
-	--size_;
+	delete[] temp->value_;
+	delete temp;
+	--stack.size_;
 }
 
-std::optional<std::string> stack::Top() const
+const char* Top(const stack& stack)
 {
-	if (size_ == 0) {
-		return std::nullopt;
+	if (stack.head_ == nullptr) {
+		return nullptr;
 	}
-	return head_->value_;
+
+	return stack.head_->value_;
 }
 
-void stack::Clear()
+void Clear(stack& stack)
 {
-	while (size_ != 0) {
-		Pop();
+	while (stack.head_ != nullptr) {
+		Pop(stack);
 	}
 }
 
-int stack::Size() const
+int Size(stack& stack)
 {
-	return size_;
+	return stack.size_;
 }

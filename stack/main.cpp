@@ -1,13 +1,15 @@
 #include <iostream>
 
 #include "stack.h"
-#include <string>
 
 int main() {
-    stack s1;
+    stack testik;
+    
+    char check[50] = "Первая строка";
+    Push(testik, check);
+    std::cout << Top(testik);
+    Pop(testik);
+    std::cout << Size(testik);
 
-    s1.Push("A");
-    s1.Push("B");
-    s1.Push("C");
-    std::cout << s1.Top().value();
+    Clear(testik);
 }
