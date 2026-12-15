@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\1b6515fd7659b3c25f040a61e1aa4271\googletest-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\1b6515fd7659b3c25f040a61e1aa4271\googletest-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\1b6515fd7659b3c25f040a61e1aa4271\googletest-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\1b6515fd7659b3c25f040a61e1aa4271\googletest-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\1b6515fd7659b3c25f040a61e1aa4271\googletest-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\1b6515fd7659b3c25f040a61e1aa4271\googletest-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\1b6515fd7659b3c25f040a61e1aa4271\googletest-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\1b6515fd7659b3c25f040a61e1aa4271\googletest-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\7de9e568ce0c9c6dfa40a5fb39b6083f\googletest-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\813cd35c3ed3a559653c72c944170424\googletest-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Akim\Desktop\Projects\cpp_homework_hse\string\build\_deps\googletest-subbuild\CMakeFiles\googletest-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2C9387AB-9C1A-3CF5-9113-3CB2E9F92089}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

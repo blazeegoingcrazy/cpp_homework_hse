@@ -49,14 +49,18 @@ public:
 			return *this;
 		}
 
-		char* temp = new char[other.capacity_ + 1];
+		if (other.size_ > capacity_) {
+			char* temp = new char[other.capacity_ + 1];
 
-		std::memcpy(temp, other.data_, other.size_ + 1);
-		delete[] data_;
+			delete[] data_;
 
-		data_ = temp;
+			data_ = temp;
+			capacity_ = other.capacity_;
+		}
+
+		std::memcpy(data_, other.data_, other.size_ + 1);
+
 		size_ = other.size_;
-		capacity_ = other.capacity_;
 
 		return *this;
 	}
@@ -71,40 +75,48 @@ public:
 		return this->Data()[index];
 	}
 
-	bool operator==(const String& other) const
+	friend bool operator==(const String& lhs,
+		const String& rhs)
 	{
-		if (size_ != other.size_) {
+		if (lhs.size_ != rhs.size_) {
 			return false;
 		}
-		return !std::memcmp(this->Data(), other.Data(), size_);
+
+		return std::memcmp(lhs.data_, rhs.data_,
+			lhs.size_) == 0;
 	}
 
-	bool operator<(const String& other) const
+	friend bool operator<(const String& lhs,
+		const String& rhs)
 	{
-		size_t min_size = std::min(size_, other.size_);
+		size_t min_size = std::min(lhs.size_, rhs.size_);
 
-		int result = std::memcmp(Data(), other.Data(), min_size);
+		int result = std::memcmp(lhs.data_,
+			rhs.data_, min_size);
 
 		if (result != 0) {
 			return result < 0;
 		}
 
-		return size_ < other.size_;
+		return lhs.size_ < rhs.size_;
 	}
 
-	bool operator>(const String& other) const
+	friend bool operator>(const String& lhs,
+		const String& rhs)
 	{
-		return other < *this;
+		return rhs < lhs;
 	}
 
-	bool operator<=(const String& other) const
+	friend bool operator<=(const String& lhs,
+		const String& rhs)
 	{
-		return !(other < *this);
+		return !(rhs < lhs);
 	}
 
-	bool operator>=(const String& other) const
+	friend bool operator>=(const String& lhs,
+		const String& rhs)
 	{
-		return !(*this < other);
+		return !(lhs < rhs);
 	}
 
 	String& operator+=(const String& other)
@@ -164,6 +176,8 @@ public:
 	String Substr(size_t start, size_t count) const;
 
 private:
+	String(const String& s, size_t start, size_t cnt);
+
 	size_t size_ = 0;
 	size_t capacity_ = 0;
 	char* data_;

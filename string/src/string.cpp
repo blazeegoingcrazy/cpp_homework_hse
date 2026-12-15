@@ -1,4 +1,4 @@
-﻿#include "mystring.h"
+﻿#include "string.hpp"
 
 size_t String::Size() const
 {
@@ -40,13 +40,16 @@ void String::PushBack(char c)
 {
     if (size_ >= capacity_) {
         // Перевыделение памяти
-        capacity_ = (size_ + 1) * 2;
-        char* temp = new char[capacity_ + 1];
+        size_t new_capacity = (size_ + 1) * 2;
+
+        char* temp = new char[new_capacity + 1];
+
         std::memcpy(temp, data_, size_ + 1);
 
         delete[] data_;
-        data_ = temp;
 
+        data_ = temp;
+        capacity_ = new_capacity;
     }
 
     // size_ < capacity_
@@ -73,11 +76,14 @@ void String::ShrinkToFit()
 
     // Есть избыточная память
     capacity_ = size_;
-    char* temp = new char[capacity_ + 1];
+    char* temp = new char[size_ + 1];
 
     std::memcpy(temp, data_, size_ + 1);
+
     delete[] data_;
+
     data_ = temp;
+    capacity_ = size_;
 }
 
 char& String::Front()
@@ -148,9 +154,13 @@ String String::Substr(size_t start, size_t count) const
 
     count = std::min(count, size_ - start);
 
-    String result(count, '\0');
+    return String(*this, start, count);
+}
 
-    std::memcpy(result.data_, data_ + start, count);
+String::String(const String& s, size_t start, size_t cnt)
+    : size_(cnt), capacity_(cnt), data_(new char[cnt + 1])
+{
+    std::memcpy(data_, s.data_ + start, cnt);
 
-    return result;
+    data_[size_] = '\0';
 }

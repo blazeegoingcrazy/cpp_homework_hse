@@ -1,0 +1,159 @@
+{
+  "tests": 27,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "ExampleTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "Simple",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "name": "YourTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "Test",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "name": "String",
+      "tests": 25,
+      "testsuite": [
+        {
+          "name": "Basic",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 29
+        },
+        {
+          "name": "Const",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 49
+        },
+        {
+          "name": "LongStrings",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 91
+        },
+        {
+          "name": "Streams",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 143
+        },
+        {
+          "name": "Assignments",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 172
+        },
+        {
+          "name": "FindSubstr",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 197
+        },
+        {
+          "name": "Allocations",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 283
+        },
+        {
+          "name": "Compare",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 351
+        },
+        {
+          "name": "ConstructorsDestructor",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 418
+        },
+        {
+          "name": "IndexOperatorRead",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 434
+        },
+        {
+          "name": "IndexOperatorWrite",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 449
+        },
+        {
+          "name": "Empty",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 456
+        },
+        {
+          "name": "CStyleToString",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 477
+        },
+        {
+          "name": "Copy",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 487
+        },
+        {
+          "name": "CopyNotShallow",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 525
+        },
+        {
+          "name": "Assignment",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 584
+        },
+        {
+          "name": "PushBack",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 606
+        },
+        {
+          "name": "PopBack",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 622
+        },
+        {
+          "name": "Output",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 629
+        },
+        {
+          "name": "Input",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 647
+        },
+        {
+          "name": "Plus",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 655
+        },
+        {
+          "name": "PlusAssign",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 688
+        },
+        {
+          "name": "BackFront",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 717
+        },
+        {
+          "name": "FindRfind",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 727
+        },
+        {
+          "name": "ShrinkToFit",
+          "file": "C:\\Users\\Akim\\Desktop\\Projects\\cpp_homework_hse\\string\\tests\\test.cpp",
+          "line": 754
+        }
+      ]
+    }
+  ]
+}
