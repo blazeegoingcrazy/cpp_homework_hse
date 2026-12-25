@@ -1,0 +1,17 @@
+{
+  "tests": 1,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "YourTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "Test",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\playground.cpp",
+          "line": 6
+        }
+      ]
+    }
+  ]
+}

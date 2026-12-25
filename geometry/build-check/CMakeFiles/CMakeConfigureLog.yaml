@@ -1,0 +1,1359 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Windows - 10.0.26300 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      ðÆðÁÐÇÐüð©ÐÅ MSBuild 18.9.1+a81b43525 ð┤ð╗ÐÅ .NET Framework
+      ðíð▒ð¥ÐÇð║ð░ ð¢ð░Ðçð░Ðéð░ 25.12.2026 18:49:27.
+      
+      ðƒÐÇð¥ðÁð║Ðé "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\4.3.1-msvc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ð▓ ÐâðÀð╗ðÁ 1 (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+      PrepareForBuild:
+        ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "Debug\\".
+        ðíÐéÐÇÐâð║ÐéÐâÐÇð©ÐÇð¥ð▓ð░ð¢ð¢Ðïð╣ ð▓Ðïð▓ð¥ð┤ ð▓ð║ð╗ÐÄÐçðÁð¢. ðñð¥ÐÇð╝ð░Ðéð©ÐÇð¥ð▓ð░ð¢ð©ðÁ ð┤ð©ð░ð│ð¢ð¥ÐüÐéð©ð║ð© ð║ð¥ð╝ð┐ð©ð╗ÐÅÐéð¥ÐÇð░ ð▒Ðâð┤ðÁÐé ð¥ÐéÐÇð░ðÂð░ÐéÐî ð©ðÁÐÇð░ÐÇÐàð©ÐÄ ð¥Ðêð©ð▒ð¥ð║. ðƒð¥ð┤ÐÇð¥ð▒ð¢ðÁðÁ Ðüð╝. https://aka.ms/cpp/structured-output.
+        ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        ðíð¥ðÀð┤ð░ð¢ð©ðÁ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild", Ðéð░ð║ ð║ð░ð║ ð▒Ðïð╗ð¥ ðÀð░ð┤ð░ð¢ð¥ "AlwaysCreate".
+        ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\4.3.1-msvc1\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ðñð░ð╣ð╗ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" Ðâð┤ð░ð╗ÐÅðÁÐéÐüÐÅ.
+        ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      ðíð▒ð¥ÐÇð║ð░ ð┐ÐÇð¥ðÁð║Ðéð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\4.3.1-msvc1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░ (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+      
+      ðíð▒ð¥ÐÇð║ð░ ÐâÐüð┐ðÁÐêð¢ð¥ ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░.
+          ðƒÐÇðÁð┤Ðâð┐ÐÇðÁðÂð┤ðÁð¢ð©ð╣: 0
+          ð×Ðêð©ð▒ð¥ð║: 0
+      
+      ðƒÐÇð¥Ðêð╗ð¥ ð▓ÐÇðÁð╝ðÁð¢ð© 00:00:00.45
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/4.3.1-msvc1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Perforce/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Akim/.local/bin/"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Akim/AppData/Roaming/npm/"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Perforce/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Akim/.local/bin/"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Akim/AppData/Roaming/npm/"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/Perforce/lld-link.com"
+      - "C:/Program Files/Perforce/lld-link.exe"
+      - "C:/Program Files/Perforce/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/Git/mingw64/bin/lld-link.com"
+      - "C:/Program Files/Git/mingw64/bin/lld-link.exe"
+      - "C:/Program Files/Git/mingw64/bin/lld-link"
+      - "C:/Program Files/Git/usr/bin/lld-link.com"
+      - "C:/Program Files/Git/usr/bin/lld-link.exe"
+      - "C:/Program Files/Git/usr/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Users/Akim/.local/bin/lld-link.com"
+      - "C:/Users/Akim/.local/bin/lld-link.exe"
+      - "C:/Users/Akim/.local/bin/lld-link"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Akim/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Akim/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Akim/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Perforce/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Akim/.local/bin/"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Akim/AppData/Roaming/npm/"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Perforce/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Akim/.local/bin/"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Akim/AppData/Roaming/npm/"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt"
+      - "C:/Program Files/Perforce/mt.com"
+      - "C:/Program Files/Perforce/mt.exe"
+      - "C:/Program Files/Perforce/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/Git/mingw64/bin/mt.com"
+      - "C:/Program Files/Git/mingw64/bin/mt.exe"
+      - "C:/Program Files/Git/mingw64/bin/mt"
+      - "C:/Program Files/Git/usr/bin/mt.com"
+      - "C:/Program Files/Git/usr/bin/mt.exe"
+      - "C:/Program Files/Git/usr/bin/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/Users/Akim/.local/bin/mt.com"
+      - "C:/Users/Akim/.local/bin/mt.exe"
+      - "C:/Users/Akim/.local/bin/mt"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/mt"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/Akim/AppData/Roaming/npm/mt.com"
+      - "C:/Users/Akim/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/Akim/AppData/Roaming/npm/mt"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/mt.com"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/mt.exe"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Perforce/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Akim/.local/bin/"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Akim/AppData/Roaming/npm/"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:596 (enable_language)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:569 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC-CXX.cmake:6 (__windows_compiler_msvc)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Perforce/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Akim/.local/bin/"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Akim/AppData/Roaming/npm/"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/"
+      - "C:/Program Files (x86)/geometry/bin/"
+      - "C:/Program Files (x86)/geometry/sbin/"
+      - "C:/Program Files (x86)/geometry/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc"
+      - "C:/Program Files/Perforce/rc.com"
+      - "C:/Program Files/Perforce/rc.exe"
+      - "C:/Program Files/Perforce/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/Git/mingw64/bin/rc.com"
+      - "C:/Program Files/Git/mingw64/bin/rc.exe"
+      - "C:/Program Files/Git/mingw64/bin/rc"
+      - "C:/Program Files/Git/usr/bin/rc.com"
+      - "C:/Program Files/Git/usr/bin/rc.exe"
+      - "C:/Program Files/Git/usr/bin/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/Users/Akim/.local/bin/rc.com"
+      - "C:/Users/Akim/.local/bin/rc.exe"
+      - "C:/Users/Akim/.local/bin/rc"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/rc"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/Akim/AppData/Roaming/npm/rc.com"
+      - "C:/Users/Akim/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/Akim/AppData/Roaming/npm/rc"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/rc.com"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/rc.exe"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/rc"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/rc"
+      - "C:/Program Files (x86)/geometry/bin/rc.com"
+      - "C:/Program Files (x86)/geometry/bin/rc.exe"
+      - "C:/Program Files (x86)/geometry/bin/rc"
+      - "C:/Program Files (x86)/geometry/sbin/rc.com"
+      - "C:/Program Files (x86)/geometry/sbin/rc.exe"
+      - "C:/Program Files (x86)/geometry/sbin/rc"
+      - "C:/Program Files (x86)/geometry/rc.com"
+      - "C:/Program Files (x86)/geometry/rc.exe"
+      - "C:/Program Files (x86)/geometry/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/geometry"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake"
+        - "C:/Program Files (x86)/geometry"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-s1kobq"
+      binary: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-s1kobq"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-s1kobq'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_19155.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ðÆðÁÐÇÐüð©ÐÅ MSBuild 18.9.1+a81b43525 ð┤ð╗ÐÅ .NET Framework
+        ðíð▒ð¥ÐÇð║ð░ ð¢ð░Ðçð░Ðéð░ 25.12.2026 18:49:27.
+        
+        ðƒÐÇð¥ðÁð║Ðé "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-s1kobq\\cmTC_19155.vcxproj" ð▓ ÐâðÀð╗ðÁ 1 (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+        PrepareForBuild:
+          ðíÐéÐÇÐâð║ÐéÐâÐÇð©ÐÇð¥ð▓ð░ð¢ð¢Ðïð╣ ð▓Ðïð▓ð¥ð┤ ð▓ð║ð╗ÐÄÐçðÁð¢. ðñð¥ÐÇð╝ð░Ðéð©ÐÇð¥ð▓ð░ð¢ð©ðÁ ð┤ð©ð░ð│ð¢ð¥ÐüÐéð©ð║ð© ð║ð¥ð╝ð┐ð©ð╗ÐÅÐéð¥ÐÇð░ ð▒Ðâð┤ðÁÐé ð¥ÐéÐÇð░ðÂð░ÐéÐî ð©ðÁÐÇð░ÐÇÐàð©ÐÄ ð¥Ðêð©ð▒ð¥ð║. ðƒð¥ð┤ÐÇð¥ð▒ð¢ðÁðÁ Ðüð╝. https://aka.ms/cpp/structured-output.
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-s1kobq\\Debug\\".
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "cmTC_19155.dir\\Debug\\cmTC_19155.tlog\\".
+        InitializeBuildStatus:
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ "cmTC_19155.dir\\Debug\\cmTC_19155.tlog\\unsuccessfulbuild", Ðéð░ð║ ð║ð░ð║ ð▒Ðïð╗ð¥ ðÀð░ð┤ð░ð¢ð¥ "AlwaysCreate".
+          ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "cmTC_19155.dir\\Debug\\cmTC_19155.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_19155.dir\\Debug\\\\" /Fd"cmTC_19155.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36256 for x64
+          (C) ðÜð¥ÐÇð┐ð¥ÐÇð░Ðåð©ÐÅ ð£ð░ð╣ð║ÐÇð¥Ðüð¥ÐäÐé (Microsoft Corporation).  ðÆÐüðÁ ð┐ÐÇð░ð▓ð░ ðÀð░Ðëð©ÐëðÁð¢Ðï.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_19155.dir\\Debug\\\\" /Fd"cmTC_19155.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-s1kobq\\Debug\\cmTC_19155.exe" /INCREMENTAL /ILK:"cmTC_19155.dir\\Debug\\cmTC_19155.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-s1kobq/Debug/cmTC_19155.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-s1kobq/Debug/cmTC_19155.lib" /MACHINE:X64  /machine:x64 cmTC_19155.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_19155.vcxproj -> C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-s1kobq\\Debug\\cmTC_19155.exe
+        FinalizeBuildStatus:
+          ðñð░ð╣ð╗ "cmTC_19155.dir\\Debug\\cmTC_19155.tlog\\unsuccessfulbuild" Ðâð┤ð░ð╗ÐÅðÁÐéÐüÐÅ.
+          ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "cmTC_19155.dir\\Debug\\cmTC_19155.tlog\\cmTC_19155.lastbuildstate".
+        ðíð▒ð¥ÐÇð║ð░ ð┐ÐÇð¥ðÁð║Ðéð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-s1kobq\\cmTC_19155.vcxproj" ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░ (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+        
+        ðíð▒ð¥ÐÇð║ð░ ÐâÐüð┐ðÁÐêð¢ð¥ ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░.
+            ðƒÐÇðÁð┤Ðâð┐ÐÇðÁðÂð┤ðÁð¢ð©ð╣: 0
+            ð×Ðêð©ð▒ð¥ð║: 0
+        
+        ðƒÐÇð¥Ðêð╗ð¥ ð▓ÐÇðÁð╝ðÁð¢ð© 00:00:00.50
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.51.36256.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build-check/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/geometry"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake"
+        - "C:/Program Files (x86)/geometry"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build-check/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      ðÆðÁÐÇÐüð©ÐÅ MSBuild 18.9.1+a81b43525 ð┤ð╗ÐÅ .NET Framework
+      ðíð▒ð¥ÐÇð║ð░ ð¢ð░Ðçð░Ðéð░ 25.12.2026 18:49:33.
+      
+      ðƒÐÇð¥ðÁð║Ðé "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\4.3.1-msvc1\\CompilerIdC\\CompilerIdC.vcxproj" ð▓ ÐâðÀð╗ðÁ 1 (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+      PrepareForBuild:
+        ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "Debug\\".
+        ðíÐéÐÇÐâð║ÐéÐâÐÇð©ÐÇð¥ð▓ð░ð¢ð¢Ðïð╣ ð▓Ðïð▓ð¥ð┤ ð▓ð║ð╗ÐÄÐçðÁð¢. ðñð¥ÐÇð╝ð░Ðéð©ÐÇð¥ð▓ð░ð¢ð©ðÁ ð┤ð©ð░ð│ð¢ð¥ÐüÐéð©ð║ð© ð║ð¥ð╝ð┐ð©ð╗ÐÅÐéð¥ÐÇð░ ð▒Ðâð┤ðÁÐé ð¥ÐéÐÇð░ðÂð░ÐéÐî ð©ðÁÐÇð░ÐÇÐàð©ÐÄ ð¥Ðêð©ð▒ð¥ð║. ðƒð¥ð┤ÐÇð¥ð▒ð¢ðÁðÁ Ðüð╝. https://aka.ms/cpp/structured-output.
+        ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        ðíð¥ðÀð┤ð░ð¢ð©ðÁ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild", Ðéð░ð║ ð║ð░ð║ ð▒Ðïð╗ð¥ ðÀð░ð┤ð░ð¢ð¥ "AlwaysCreate".
+        ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\4.3.1-msvc1\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ðñð░ð╣ð╗ "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" Ðâð┤ð░ð╗ÐÅðÁÐéÐüÐÅ.
+        ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      ðíð▒ð¥ÐÇð║ð░ ð┐ÐÇð¥ðÁð║Ðéð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\4.3.1-msvc1\\CompilerIdC\\CompilerIdC.vcxproj" ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░ (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+      
+      ðíð▒ð¥ÐÇð║ð░ ÐâÐüð┐ðÁÐêð¢ð¥ ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░.
+          ðƒÐÇðÁð┤Ðâð┐ÐÇðÁðÂð┤ðÁð¢ð©ð╣: 0
+          ð×Ðêð©ð▒ð¥ð║: 0
+      
+      ðƒÐÇð¥Ðêð╗ð¥ ð▓ÐÇðÁð╝ðÁð¢ð© 00:00:00.43
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/4.3.1-msvc1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "build-check/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Perforce/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/Akim/.local/bin/"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Akim/AppData/Roaming/npm/"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/"
+      - "C:/Program Files (x86)/geometry/bin/"
+      - "C:/Program Files (x86)/geometry/sbin/"
+      - "C:/Program Files (x86)/geometry/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/Perforce/lld-link.com"
+      - "C:/Program Files/Perforce/lld-link.exe"
+      - "C:/Program Files/Perforce/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/Git/mingw64/bin/lld-link.com"
+      - "C:/Program Files/Git/mingw64/bin/lld-link.exe"
+      - "C:/Program Files/Git/mingw64/bin/lld-link"
+      - "C:/Program Files/Git/usr/bin/lld-link.com"
+      - "C:/Program Files/Git/usr/bin/lld-link.exe"
+      - "C:/Program Files/Git/usr/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Users/Akim/.local/bin/lld-link.com"
+      - "C:/Users/Akim/.local/bin/lld-link.exe"
+      - "C:/Users/Akim/.local/bin/lld-link"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/Akim/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Akim/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Akim/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Akim/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Akim/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/Akim/AppData/Local/Programs/Ollama/lld-link"
+      - "C:/Program Files/bin/lld-link.com"
+      - "C:/Program Files/bin/lld-link.exe"
+      - "C:/Program Files/bin/lld-link"
+      - "C:/Program Files/sbin/lld-link.com"
+      - "C:/Program Files/sbin/lld-link.exe"
+      - "C:/Program Files/sbin/lld-link"
+      - "C:/Program Files/lld-link.com"
+      - "C:/Program Files/lld-link.exe"
+      - "C:/Program Files/lld-link"
+      - "C:/Program Files (x86)/bin/lld-link.com"
+      - "C:/Program Files (x86)/bin/lld-link.exe"
+      - "C:/Program Files (x86)/bin/lld-link"
+      - "C:/Program Files (x86)/sbin/lld-link.com"
+      - "C:/Program Files (x86)/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/sbin/lld-link"
+      - "C:/Program Files (x86)/lld-link.com"
+      - "C:/Program Files (x86)/lld-link.exe"
+      - "C:/Program Files (x86)/lld-link"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/lld-link"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/lld-link"
+      - "C:/Program Files (x86)/geometry/bin/lld-link.com"
+      - "C:/Program Files (x86)/geometry/bin/lld-link.exe"
+      - "C:/Program Files (x86)/geometry/bin/lld-link"
+      - "C:/Program Files (x86)/geometry/sbin/lld-link.com"
+      - "C:/Program Files (x86)/geometry/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/geometry/sbin/lld-link"
+      - "C:/Program Files (x86)/geometry/lld-link.com"
+      - "C:/Program Files (x86)/geometry/lld-link.exe"
+      - "C:/Program Files (x86)/geometry/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Perforce\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Users\\Akim\\.local\\bin"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Akim\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Akim\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Akim\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/geometry"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake"
+        - "C:/Program Files (x86)/geometry"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build-check/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-xqsva1"
+      binary: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-xqsva1"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-xqsva1'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_b3d05.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ðÆðÁÐÇÐüð©ÐÅ MSBuild 18.9.1+a81b43525 ð┤ð╗ÐÅ .NET Framework
+        ðíð▒ð¥ÐÇð║ð░ ð¢ð░Ðçð░Ðéð░ 25.12.2026 18:49:33.
+        
+        ðƒÐÇð¥ðÁð║Ðé "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-xqsva1\\cmTC_b3d05.vcxproj" ð▓ ÐâðÀð╗ðÁ 1 (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+        PrepareForBuild:
+          ðíÐéÐÇÐâð║ÐéÐâÐÇð©ÐÇð¥ð▓ð░ð¢ð¢Ðïð╣ ð▓Ðïð▓ð¥ð┤ ð▓ð║ð╗ÐÄÐçðÁð¢. ðñð¥ÐÇð╝ð░Ðéð©ÐÇð¥ð▓ð░ð¢ð©ðÁ ð┤ð©ð░ð│ð¢ð¥ÐüÐéð©ð║ð© ð║ð¥ð╝ð┐ð©ð╗ÐÅÐéð¥ÐÇð░ ð▒Ðâð┤ðÁÐé ð¥ÐéÐÇð░ðÂð░ÐéÐî ð©ðÁÐÇð░ÐÇÐàð©ÐÄ ð¥Ðêð©ð▒ð¥ð║. ðƒð¥ð┤ÐÇð¥ð▒ð¢ðÁðÁ Ðüð╝. https://aka.ms/cpp/structured-output.
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-xqsva1\\Debug\\".
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "cmTC_b3d05.dir\\Debug\\cmTC_b3d05.tlog\\".
+        InitializeBuildStatus:
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ "cmTC_b3d05.dir\\Debug\\cmTC_b3d05.tlog\\unsuccessfulbuild", Ðéð░ð║ ð║ð░ð║ ð▒Ðïð╗ð¥ ðÀð░ð┤ð░ð¢ð¥ "AlwaysCreate".
+          ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "cmTC_b3d05.dir\\Debug\\cmTC_b3d05.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_b3d05.dir\\Debug\\\\" /Fd"cmTC_b3d05.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36256 for x64
+          (C) ðÜð¥ÐÇð┐ð¥ÐÇð░Ðåð©ÐÅ ð£ð░ð╣ð║ÐÇð¥Ðüð¥ÐäÐé (Microsoft Corporation).  ðÆÐüðÁ ð┐ÐÇð░ð▓ð░ ðÀð░Ðëð©ÐëðÁð¢Ðï.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_b3d05.dir\\Debug\\\\" /Fd"cmTC_b3d05.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-xqsva1\\Debug\\cmTC_b3d05.exe" /INCREMENTAL /ILK:"cmTC_b3d05.dir\\Debug\\cmTC_b3d05.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-xqsva1/Debug/cmTC_b3d05.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-xqsva1/Debug/cmTC_b3d05.lib" /MACHINE:X64  /machine:x64 cmTC_b3d05.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_b3d05.vcxproj -> C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-xqsva1\\Debug\\cmTC_b3d05.exe
+        FinalizeBuildStatus:
+          ðñð░ð╣ð╗ "cmTC_b3d05.dir\\Debug\\cmTC_b3d05.tlog\\unsuccessfulbuild" Ðâð┤ð░ð╗ÐÅðÁÐéÐüÐÅ.
+          ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "cmTC_b3d05.dir\\Debug\\cmTC_b3d05.tlog\\cmTC_b3d05.lastbuildstate".
+        ðíð▒ð¥ÐÇð║ð░ ð┐ÐÇð¥ðÁð║Ðéð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-xqsva1\\cmTC_b3d05.vcxproj" ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░ (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+        
+        ðíð▒ð¥ÐÇð║ð░ ÐâÐüð┐ðÁÐêð¢ð¥ ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░.
+            ðƒÐÇðÁð┤Ðâð┐ÐÇðÁðÂð┤ðÁð¢ð©ð╣: 0
+            ð×Ðêð©ð▒ð¥ð║: 0
+        
+        ðƒÐÇð¥Ðêð╗ð¥ ð▓ÐÇðÁð╝ðÁð¢ð© 00:00:00.40
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build-check/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build-check/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.51.36256.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "build-check/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build-check/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-b4kvik"
+      binary: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-b4kvik"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-b4kvik'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_057c4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ðÆðÁÐÇÐüð©ÐÅ MSBuild 18.9.1+a81b43525 ð┤ð╗ÐÅ .NET Framework
+        ðíð▒ð¥ÐÇð║ð░ ð¢ð░Ðçð░Ðéð░ 25.12.2026 18:49:34.
+        
+        ðƒÐÇð¥ðÁð║Ðé "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\cmTC_057c4.vcxproj" ð▓ ÐâðÀð╗ðÁ 1 (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+        PrepareForBuild:
+          ðíÐéÐÇÐâð║ÐéÐâÐÇð©ÐÇð¥ð▓ð░ð¢ð¢Ðïð╣ ð▓Ðïð▓ð¥ð┤ ð▓ð║ð╗ÐÄÐçðÁð¢. ðñð¥ÐÇð╝ð░Ðéð©ÐÇð¥ð▓ð░ð¢ð©ðÁ ð┤ð©ð░ð│ð¢ð¥ÐüÐéð©ð║ð© ð║ð¥ð╝ð┐ð©ð╗ÐÅÐéð¥ÐÇð░ ð▒Ðâð┤ðÁÐé ð¥ÐéÐÇð░ðÂð░ÐéÐî ð©ðÁÐÇð░ÐÇÐàð©ÐÄ ð¥Ðêð©ð▒ð¥ð║. ðƒð¥ð┤ÐÇð¥ð▒ð¢ðÁðÁ Ðüð╝. https://aka.ms/cpp/structured-output.
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\Debug\\".
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "cmTC_057c4.dir\\Debug\\cmTC_057c4.tlog\\".
+        InitializeBuildStatus:
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ "cmTC_057c4.dir\\Debug\\cmTC_057c4.tlog\\unsuccessfulbuild", Ðéð░ð║ ð║ð░ð║ ð▒Ðïð╗ð¥ ðÀð░ð┤ð░ð¢ð¥ "AlwaysCreate".
+          ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "cmTC_057c4.dir\\Debug\\cmTC_057c4.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_057c4.dir\\Debug\\\\" /Fd"cmTC_057c4.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36256 for x64
+          (C) ðÜð¥ÐÇð┐ð¥ÐÇð░Ðåð©ÐÅ ð£ð░ð╣ð║ÐÇð¥Ðüð¥ÐäÐé (Microsoft Corporation).  ðÆÐüðÁ ð┐ÐÇð░ð▓ð░ ðÀð░Ðëð©ÐëðÁð¢Ðï.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_057c4.dir\\Debug\\\\" /Fd"cmTC_057c4.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\src.c"
+          src.c
+        C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\src.c(1,10): error C1083: ðØðÁ Ðâð┤ð░ðÁÐéÐüÐÅ ð¥Ðéð║ÐÇÐïÐéÐî Ðäð░ð╣ð╗ ð▓ð║ð╗ÐÄÐçðÁð¢ð©ðÁ: pthread.h: No such file or directory, [C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\cmTC_057c4.vcxproj]
+        ðíð▒ð¥ÐÇð║ð░ ð┐ÐÇð¥ðÁð║Ðéð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\cmTC_057c4.vcxproj" ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░ (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ) Ðü ð¥Ðêð©ð▒ð║ð¥ð╣.
+        
+        ð×Ðêð©ð▒ð║ð░ Ðüð▒ð¥ÐÇð║ð©.
+        
+        "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\cmTC_057c4.vcxproj" (ÐåðÁð╗ðÁð▓ð¥ð╣ ð¥ð▒ÐèðÁð║Ðé ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ) (1) ->
+        (ðªðÁð╗ðÁð▓ð¥ð╣ ð¥ð▒ÐèðÁð║Ðé ClCompile) -> 
+          C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\src.c(1,10): error C1083: ðØðÁ Ðâð┤ð░ðÁÐéÐüÐÅ ð¥Ðéð║ÐÇÐïÐéÐî Ðäð░ð╣ð╗ ð▓ð║ð╗ÐÄÐçðÁð¢ð©ðÁ: pthread.h: No such file or directory, [C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-b4kvik\\cmTC_057c4.vcxproj]
+        
+            ðƒÐÇðÁð┤Ðâð┐ÐÇðÁðÂð┤ðÁð¢ð©ð╣: 0
+            ð×Ðêð©ð▒ð¥ð║: 1
+        
+        ðƒÐÇð¥Ðêð╗ð¥ ð▓ÐÇðÁð╝ðÁð¢ð© 00:00:00.20
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "build-check/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build-check/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-r2h8hl"
+      binary: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-r2h8hl"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-r2h8hl'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d8547.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ðÆðÁÐÇÐüð©ÐÅ MSBuild 18.9.1+a81b43525 ð┤ð╗ÐÅ .NET Framework
+        ðíð▒ð¥ÐÇð║ð░ ð¢ð░Ðçð░Ðéð░ 25.12.2026 18:49:34.
+        
+        ðƒÐÇð¥ðÁð║Ðé "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\cmTC_d8547.vcxproj" ð▓ ÐâðÀð╗ðÁ 1 (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+        PrepareForBuild:
+          ðíÐéÐÇÐâð║ÐéÐâÐÇð©ÐÇð¥ð▓ð░ð¢ð¢Ðïð╣ ð▓Ðïð▓ð¥ð┤ ð▓ð║ð╗ÐÄÐçðÁð¢. ðñð¥ÐÇð╝ð░Ðéð©ÐÇð¥ð▓ð░ð¢ð©ðÁ ð┤ð©ð░ð│ð¢ð¥ÐüÐéð©ð║ð© ð║ð¥ð╝ð┐ð©ð╗ÐÅÐéð¥ÐÇð░ ð▒Ðâð┤ðÁÐé ð¥ÐéÐÇð░ðÂð░ÐéÐî ð©ðÁÐÇð░ÐÇÐàð©ÐÄ ð¥Ðêð©ð▒ð¥ð║. ðƒð¥ð┤ÐÇð¥ð▒ð¢ðÁðÁ Ðüð╝. https://aka.ms/cpp/structured-output.
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\Debug\\".
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "cmTC_d8547.dir\\Debug\\cmTC_d8547.tlog\\".
+        InitializeBuildStatus:
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ "cmTC_d8547.dir\\Debug\\cmTC_d8547.tlog\\unsuccessfulbuild", Ðéð░ð║ ð║ð░ð║ ð▒Ðïð╗ð¥ ðÀð░ð┤ð░ð¢ð¥ "AlwaysCreate".
+          ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "cmTC_d8547.dir\\Debug\\cmTC_d8547.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d8547.dir\\Debug\\\\" /Fd"cmTC_d8547.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36256 for x64
+          (C) ðÜð¥ÐÇð┐ð¥ÐÇð░Ðåð©ÐÅ ð£ð░ð╣ð║ÐÇð¥Ðüð¥ÐäÐé (Microsoft Corporation).  ðÆÐüðÁ ð┐ÐÇð░ð▓ð░ ðÀð░Ðëð©ÐëðÁð¢Ðï.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d8547.dir\\Debug\\\\" /Fd"cmTC_d8547.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\Debug\\cmTC_d8547.exe" /INCREMENTAL /ILK:"cmTC_d8547.dir\\Debug\\cmTC_d8547.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-r2h8hl/Debug/cmTC_d8547.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-r2h8hl/Debug/cmTC_d8547.lib" /MACHINE:X64  /machine:x64 cmTC_d8547.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ?? ??????? ??????? ???? "pthreads.lib" [C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\cmTC_d8547.vcxproj]
+        ðíð▒ð¥ÐÇð║ð░ ð┐ÐÇð¥ðÁð║Ðéð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\cmTC_d8547.vcxproj" ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░ (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ) Ðü ð¥Ðêð©ð▒ð║ð¥ð╣.
+        
+        ð×Ðêð©ð▒ð║ð░ Ðüð▒ð¥ÐÇð║ð©.
+        
+        "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\cmTC_d8547.vcxproj" (ÐåðÁð╗ðÁð▓ð¥ð╣ ð¥ð▒ÐèðÁð║Ðé ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ) (1) ->
+        (ðªðÁð╗ðÁð▓ð¥ð╣ ð¥ð▒ÐèðÁð║Ðé Link) -> 
+          LINK : fatal error LNK1104: ?? ??????? ??????? ???? "pthreads.lib" [C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-r2h8hl\\cmTC_d8547.vcxproj]
+        
+            ðƒÐÇðÁð┤Ðâð┐ÐÇðÁðÂð┤ðÁð¢ð©ð╣: 0
+            ð×Ðêð©ð▒ð¥ð║: 1
+        
+        ðƒÐÇð¥Ðêð╗ð¥ ð▓ÐÇðÁð╝ðÁð¢ð© 00:00:00.27
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.3/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "build-check/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build-check/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-jrbxyw"
+      binary: "C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-jrbxyw"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-jrbxyw'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_dd279.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        ðÆðÁÐÇÐüð©ÐÅ MSBuild 18.9.1+a81b43525 ð┤ð╗ÐÅ .NET Framework
+        ðíð▒ð¥ÐÇð║ð░ ð¢ð░Ðçð░Ðéð░ 25.12.2026 18:49:35.
+        
+        ðƒÐÇð¥ðÁð║Ðé "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\cmTC_dd279.vcxproj" ð▓ ÐâðÀð╗ðÁ 1 (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ).
+        PrepareForBuild:
+          ðíÐéÐÇÐâð║ÐéÐâÐÇð©ÐÇð¥ð▓ð░ð¢ð¢Ðïð╣ ð▓Ðïð▓ð¥ð┤ ð▓ð║ð╗ÐÄÐçðÁð¢. ðñð¥ÐÇð╝ð░Ðéð©ÐÇð¥ð▓ð░ð¢ð©ðÁ ð┤ð©ð░ð│ð¢ð¥ÐüÐéð©ð║ð© ð║ð¥ð╝ð┐ð©ð╗ÐÅÐéð¥ÐÇð░ ð▒Ðâð┤ðÁÐé ð¥ÐéÐÇð░ðÂð░ÐéÐî ð©ðÁÐÇð░ÐÇÐàð©ÐÄ ð¥Ðêð©ð▒ð¥ð║. ðƒð¥ð┤ÐÇð¥ð▒ð¢ðÁðÁ Ðüð╝. https://aka.ms/cpp/structured-output.
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\Debug\\".
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ ð║ð░Ðéð░ð╗ð¥ð│ð░ "cmTC_dd279.dir\\Debug\\cmTC_dd279.tlog\\".
+        InitializeBuildStatus:
+          ðíð¥ðÀð┤ð░ð¢ð©ðÁ "cmTC_dd279.dir\\Debug\\cmTC_dd279.tlog\\unsuccessfulbuild", Ðéð░ð║ ð║ð░ð║ ð▒Ðïð╗ð¥ ðÀð░ð┤ð░ð¢ð¥ "AlwaysCreate".
+          ð×ð▒ÐÇð░ÐëðÁð¢ð©ðÁ ð║ "cmTC_dd279.dir\\Debug\\cmTC_dd279.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_dd279.dir\\Debug\\\\" /Fd"cmTC_dd279.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36256 for x64
+          (C) ðÜð¥ÐÇð┐ð¥ÐÇð░Ðåð©ÐÅ ð£ð░ð╣ð║ÐÇð¥Ðüð¥ÐäÐé (Microsoft Corporation).  ðÆÐüðÁ ð┐ÐÇð░ð▓ð░ ðÀð░Ðëð©ÐëðÁð¢Ðï.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_dd279.dir\\Debug\\\\" /Fd"cmTC_dd279.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\Debug\\cmTC_dd279.exe" /INCREMENTAL /ILK:"cmTC_dd279.dir\\Debug\\cmTC_dd279.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-jrbxyw/Debug/cmTC_dd279.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/Akim/Desktop/geometry/build-check/CMakeFiles/CMakeScratch/TryCompile-jrbxyw/Debug/cmTC_dd279.lib" /MACHINE:X64  /machine:x64 cmTC_dd279.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ?? ??????? ??????? ???? "pthread.lib" [C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\cmTC_dd279.vcxproj]
+        ðíð▒ð¥ÐÇð║ð░ ð┐ÐÇð¥ðÁð║Ðéð░ "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\cmTC_dd279.vcxproj" ðÀð░ð▓ðÁÐÇÐêðÁð¢ð░ (ÐåðÁð╗ðÁð▓ÐïðÁ ð¥ð▒ÐèðÁð║ÐéÐï ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ) Ðü ð¥Ðêð©ð▒ð║ð¥ð╣.
+        
+        ð×Ðêð©ð▒ð║ð░ Ðüð▒ð¥ÐÇð║ð©.
+        
+        "C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\cmTC_dd279.vcxproj" (ÐåðÁð╗ðÁð▓ð¥ð╣ ð¥ð▒ÐèðÁð║Ðé ð┐ð¥ Ðâð╝ð¥ð╗Ðçð░ð¢ð©ÐÄ) (1) ->
+        (ðªðÁð╗ðÁð▓ð¥ð╣ ð¥ð▒ÐèðÁð║Ðé Link) -> 
+          LINK : fatal error LNK1104: ?? ??????? ??????? ???? "pthread.lib" [C:\\Users\\Akim\\Desktop\\geometry\\build-check\\CMakeFiles\\CMakeScratch\\TryCompile-jrbxyw\\cmTC_dd279.vcxproj]
+        
+            ðƒÐÇðÁð┤Ðâð┐ÐÇðÁðÂð┤ðÁð¢ð©ð╣: 0
+            ð×Ðêð©ð▒ð¥ð║: 1
+        
+        ðƒÐÇð¥Ðêð╗ð¥ ð▓ÐÇðÁð╝ðÁð¢ð© 00:00:00.26
+        
+      exitCode: 1
+...

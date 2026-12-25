@@ -1,0 +1,308 @@
+{
+  "tests": 40,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Basic",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "Distance",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 64
+        },
+        {
+          "name": "SanityCheck",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 72
+        },
+        {
+          "name": "Shape",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "name": "Polygon",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "Equality",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 83
+        },
+        {
+          "name": "Convexity",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 94
+        },
+        {
+          "name": "Area",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 104
+        },
+        {
+          "name": "SimilarityCongruency",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 116
+        },
+        {
+          "name": "Transform",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 127
+        }
+      ]
+    },
+    {
+      "name": "Inheritance",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "Equality",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 159
+        },
+        {
+          "name": "Inequality",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 181
+        }
+      ]
+    },
+    {
+      "name": "Stress",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ContaintsPoint",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 201
+        }
+      ]
+    },
+    {
+      "name": "Rectangle",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ConstructFromRatio",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 238
+        }
+      ]
+    },
+    {
+      "name": "Ellipse",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "Basic",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 258
+        }
+      ]
+    },
+    {
+      "name": "Triangle",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "Basic",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 279
+        }
+      ]
+    },
+    {
+      "name": "PolygonExtra",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "EqualityVariants",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 369
+        },
+        {
+          "name": "CongruentSquares",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 385
+        },
+        {
+          "name": "SimilarSquaresAndRectangle",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 407
+        },
+        {
+          "name": "DerivedShapesSimilarityAndCongruence",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 434
+        },
+        {
+          "name": "ConcavityAndPointInclusion",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 822
+        }
+      ]
+    },
+    {
+      "name": "Transformations",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "RotationKeepsPerimeterAndArea",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 453
+        },
+        {
+          "name": "ScalingChangesPerimeterAndArea",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 468
+        },
+        {
+          "name": "ScalingWithNegativeCoefficient",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 484
+        },
+        {
+          "name": "TriangleTransformComposition_FuzzPreview",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 724
+        },
+        {
+          "name": "ShapeTransformCompositionForDifferentTypes_FuzzPreview",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 743
+        },
+        {
+          "name": "ReflectionByLine",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 862
+        }
+      ]
+    },
+    {
+      "name": "GeometryTheorems",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "ButterflyLemma",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 500
+        },
+        {
+          "name": "PtolemyForCyclicQuadrilateral",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 519
+        },
+        {
+          "name": "GeometricMeanInRightTriangle",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 538
+        },
+        {
+          "name": "EGEParallelogramTrapezoidArea",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 566
+        }
+      ]
+    },
+    {
+      "name": "PolymorphismExtra",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "VirtualAreaAndPerimeter",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 593
+        },
+        {
+          "name": "HeterogeneousPolygonComparison",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 621
+        }
+      ]
+    },
+    {
+      "name": "TriangleExtra",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "InscribedAndCircumscribedCircleRight345",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 638
+        },
+        {
+          "name": "InscribedAndCircumscribedCircleEquilateral",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 664
+        },
+        {
+          "name": "EulerLineCollinearityProperty",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 838
+        }
+      ]
+    },
+    {
+      "name": "InheritanceExtra",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "DynamicCastingRelationships",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 693
+        }
+      ]
+    },
+    {
+      "name": "LineExtra",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ConstructionFormsEquivalent",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 786
+        }
+      ]
+    },
+    {
+      "name": "EllipseExtra",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PropertiesFociEccentricityAndContainment",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 798
+        }
+      ]
+    },
+    {
+      "name": "RectangleExtra",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "DiagonalsAndCenter",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 884
+        }
+      ]
+    },
+    {
+      "name": "AlgoFiles",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "PointInside_All",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 913
+        },
+        {
+          "name": "Convex_All",
+          "file": "C:\\Users\\Akim\\Desktop\\geometry\\tests\\internal\\test.cpp",
+          "line": 960
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Akim/Desktop/geometry/build-check/test_geometry_playground[1]_tests.cmake")
+  include("C:/Users/Akim/Desktop/geometry/build-check/test_geometry_playground[1]_tests.cmake")
+else()
+  add_test(test_geometry_playground_NOT_BUILT test_geometry_playground_NOT_BUILT)
+endif()
